@@ -1,0 +1,5 @@
+{
+  "name": "Discord Webhook",
+  "webhook_url": "${DISCORD_WEBHOOK_URL}",
+  "notes": "A configurer dans Uptime Kuma > Settings > Notifications > Discord Webhook"
+}
